@@ -69,28 +69,25 @@ const PRICING = [
     track: "Build",
     price: "$797",
     originalPrice: "$997",
-    per: "Class Starts May 14, Early Sign-Up Opens May 4",
+    per: "Live now — enroll today",
     features: [
-      "8 modules | 8 labs | Exam",
+      "8 modules | 8 labs | 60-question Capstone",
       "IAM specialty credential",
       "12 months course access",
       "Permanent credential verification",
     ],
-    cta: "Notify Me at Launch",
+    cta: "Enroll Now",
     state: "live",
     color: "#2DD4BF",
-    badge: "Class Starts May 14",
-    note: "$797 Early Release Rate — through June 5",
-    href: buildMailto(
-      "Course 1 Launch Notification Request \u2014 IAM for the Agentic AI Era",
-      "Hi,\n\nPlease notify me when Course 1: IAM for the Agentic AI Era launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-    ),
+    badge: "● LIVE — Enroll Now",
+    note: "$797 Early-Bird Rate — through Aug 1",
+    href: "https://aiawarecertified.learnworlds.com/course/iam-agentic-ai-era",
   },
   {
     tier: "Course 2: AI Compliance & Governance Frameworks",
     track: "Govern",
     price: "TBD",
-    per: "Pricing announced at launch",
+    per: "Dropping in July",
     features: [
       "GRC specialty credential",
       "12 months course access",
@@ -99,16 +96,13 @@ const PRICING = [
     cta: "Notify Me at Launch",
     state: "waitlist",
     color: "#4CAF50",
-    href: buildMailto(
-      "Course 2 Launch Notification Request \u2014 AI Compliance & Governance Frameworks",
-      "Hi,\n\nPlease notify me when Course 2: AI Compliance & Governance Frameworks launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-    ),
+    href: "https://aiawarecertified.learnworlds.com/course/course-2-ai-compliance-and-governance-frameworks",
   },
   {
     tier: "Course 3: Operating & Securing AI in Production",
     track: "Operate",
     price: "TBD",
-    per: "Pricing announced at launch",
+    per: "Coming soon",
     features: [
       "Security Ops credential",
       "12 months course access",
@@ -117,16 +111,13 @@ const PRICING = [
     cta: "Notify Me at Launch",
     state: "waitlist",
     color: "#64C8FF",
-    href: buildMailto(
-      "Course 3 Launch Notification Request \u2014 Operating & Securing AI in Production",
-      "Hi,\n\nPlease notify me when Course 3: Operating & Securing AI in Production launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-    ),
+    href: "https://aiawarecertified.learnworlds.com/course/operating-and-securing-ai-in-production",
   },
   {
     tier: "Course 4: AI Engineering & Assurance",
     track: "Engineer",
     price: "TBD",
-    per: "Pricing announced at launch",
+    per: "Coming soon",
     features: [
       "Engineering credential",
       "12 months course access",
@@ -135,10 +126,7 @@ const PRICING = [
     cta: "Notify Me at Launch",
     state: "waitlist",
     color: "#F59E0B",
-    href: buildMailto(
-      "Course 4 Launch Notification Request \u2014 AI Engineering & Assurance",
-      "Hi,\n\nPlease notify me when Course 4: AI Engineering & Assurance launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-    ),
+    href: "https://aiawarecertified.learnworlds.com/course/ai-engineering-and-assurance-compliance-by-construction",
   },
   {
     tier: "Complete Program",
@@ -326,16 +314,17 @@ function HeroSection() {
         </p>
 
         <div className="cta-buttons flex flex-col sm:flex-row gap-4 mb-10">
-          <a href="#courses" className="btn-primary">Explore Courses</a>
-          <a href="#pricing" className="btn-outline">View Pricing</a>
+          <a href="https://aiawarecertified.learnworlds.com/course/iam-agentic-ai-era" target="_blank" rel="noopener noreferrer" className="btn-primary">Enroll in Course 1 &rarr;</a>
+          <a href="#courses" className="btn-outline">Explore Courses</a>
         </div>
 
         <div className="stat-pills flex flex-wrap justify-center gap-4">
           {[
-            { color: "#2DD4BF", label: "Course 1: IAM for the Agentic AI Era" },
-            { color: "#4CAF50", label: "8 Modules | 8 Labs | Exam" },
+            { color: "#ef4444", label: "Course 1: IAM for the Agentic AI Era \u2014 LIVE" },
+            { color: "#4CAF50", label: "Course 2: Dropping in July" },
+            { color: "#2DD4BF", label: "8 Modules | 8 Labs | 60-Question Capstone" },
             { color: "#64C8FF", label: "Hands-On Labs in Every Module" },
-            { color: "#F59E0B", label: "Coming Soon: Compliance \u00B7 Operations \u00B7 Engineering" },
+            { color: "#F59E0B", label: "Courses 3 & 4: Coming Soon" },
           ].map((pill) => (
             <div key={pill.label} className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/10 bg-white/[0.03] backdrop-blur-sm">
               <div className="w-2 h-2 rounded-full" style={{ background: pill.color, boxShadow: `0 0 8px ${pill.color}80` }} />
@@ -394,9 +383,9 @@ function CoursesOverviewSection() {
         <div className="grid md:grid-cols-2 gap-6">
           {/* Course 1 */}
           <div className="reveal rounded-2xl border border-[#0D7377]/30 bg-gradient-to-b from-[rgba(13,115,119,0.08)] to-transparent p-8 relative">
-            <div className="absolute top-4 right-4 px-3 py-1 rounded-full border border-[#2DD4BF]/40 bg-[#2DD4BF]/10">
-              <span className="text-[10px] text-[#2DD4BF] tracking-widest uppercase font-medium">Class Starts May 14</span>
-            </div>
+            <a href="https://aiawarecertified.learnworlds.com/course/iam-agentic-ai-era" target="_blank" rel="noopener noreferrer" className="absolute top-4 right-4 px-3 py-1 rounded-full bg-red-600 border border-red-700 hover:bg-red-500 transition-colors shadow-lg shadow-red-600/40">
+              <span className="text-[10px] text-white tracking-widest uppercase font-bold">● Live — Enroll Now</span>
+            </a>
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 rounded-lg bg-[#0D7377]/15 border border-[#0D7377]/30 flex items-center justify-center">
                 <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
@@ -418,7 +407,7 @@ function CoursesOverviewSection() {
             </p>
             <div className="space-y-2 mb-6">
               <div className="flex items-center gap-2 text-sm text-white/85">
-                <span className="text-[#0D7377]">&#9656;</span> 8 modules | 8 labs | Exam
+                <span className="text-[#0D7377]">&#9656;</span> 8 modules | 8 labs | 60-question Capstone
               </div>
               <div className="flex items-center gap-2 text-sm text-white/85">
                 <span className="text-[#0D7377]">&#9656;</span> NHIs, MCP security, privilege sprawl, ITDR, Zero Trust
@@ -428,19 +417,19 @@ function CoursesOverviewSection() {
               </div>
             </div>
             <div className="flex items-center gap-4 flex-wrap">
-              <a href="#curriculum" className="btn-primary !py-2 !px-5 !text-sm">View Modules</a>
+              <a href="https://aiawarecertified.learnworlds.com/course/iam-agentic-ai-era" target="_blank" rel="noopener noreferrer" className="btn-primary !py-2 !px-5 !text-sm">Enroll Now</a>
               <span className="text-sm text-white/85">
                 <span className="text-white/50 line-through mr-1">$997</span>
                 <span className="text-[#2DD4BF] font-semibold">$797</span>
-                <span className="text-white/75"> &mdash; Early Release Rate, through June 5</span>
+                <span className="text-white/75"> &mdash; Early-Bird Rate, through Aug 1</span>
               </span>
             </div>
           </div>
 
-          {/* Course 2 - Coming Soon */}
-          <div className="reveal rounded-2xl border border-white/8 bg-white/[0.02] p-8 relative">
-            <div className="absolute top-4 right-4 px-3 py-1 rounded-full border border-white/10 bg-white/[0.03]">
-              <span className="text-[10px] text-white/75 tracking-widest uppercase font-medium">Coming Soon</span>
+          {/* Course 2 - Dropping in July */}
+          <div className="reveal rounded-2xl border border-[#4CAF50]/30 bg-gradient-to-b from-[rgba(76,175,80,0.06)] to-transparent p-8 relative">
+            <div className="absolute top-4 right-4 px-3 py-1 rounded-full border border-[#4CAF50]/40 bg-[#4CAF50]/10">
+              <span className="text-[10px] text-[#4CAF50] tracking-widest uppercase font-medium">Dropping in July</span>
             </div>
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 rounded-lg bg-[#4CAF50]/5 border border-white/10 flex items-center justify-center">
@@ -470,11 +459,8 @@ function CoursesOverviewSection() {
               </div>
             </div>
             <div className="flex items-center gap-4">
-              <a href={buildMailto(
-                "Course 2 Launch Notification Request \u2014 AI Compliance & Governance Frameworks",
-                "Hi,\n\nPlease notify me when Course 2: AI Compliance & Governance Frameworks launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-              )} className="btn-outline !py-2 !px-5 !text-sm !border-[#4CAF50]/40 !text-[#4CAF50]">Notify Me at Launch</a>
-              <span className="text-sm text-white/75">Coming Soon</span>
+              <a href="https://aiawarecertified.learnworlds.com/course/course-2-ai-compliance-and-governance-frameworks" target="_blank" rel="noopener noreferrer" className="btn-outline !py-2 !px-5 !text-sm !border-[#4CAF50]/40 !text-[#4CAF50]">Notify Me</a>
+              <span className="text-sm text-white/75">Dropping in July</span>
             </div>
           </div>
 
@@ -511,10 +497,7 @@ function CoursesOverviewSection() {
               </div>
             </div>
             <div className="flex items-center gap-4">
-              <a href={buildMailto(
-                "Course 3 Launch Notification Request \u2014 Operating & Securing AI in Production",
-                "Hi,\n\nPlease notify me when Course 3: Operating & Securing AI in Production launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-              )} className="btn-outline !py-2 !px-5 !text-sm !border-[#64C8FF]/40 !text-[#64C8FF]">Notify Me at Launch</a>
+              <a href="https://aiawarecertified.learnworlds.com/course/operating-and-securing-ai-in-production" target="_blank" rel="noopener noreferrer" className="btn-outline !py-2 !px-5 !text-sm !border-[#64C8FF]/40 !text-[#64C8FF]">Notify Me</a>
               <span className="text-sm text-white/75">Coming Soon</span>
             </div>
           </div>
@@ -553,10 +536,7 @@ function CoursesOverviewSection() {
               </div>
             </div>
             <div className="flex items-center gap-4">
-              <a href={buildMailto(
-                "Course 4 Launch Notification Request \u2014 AI Engineering & Assurance",
-                "Hi,\n\nPlease notify me when Course 4: AI Engineering & Assurance launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-              )} className="btn-outline !py-2 !px-5 !text-sm !border-[#F59E0B]/40 !text-[#F59E0B]">Notify Me at Launch</a>
+              <a href="https://aiawarecertified.learnworlds.com/course/ai-engineering-and-assurance-compliance-by-construction" target="_blank" rel="noopener noreferrer" className="btn-outline !py-2 !px-5 !text-sm !border-[#F59E0B]/40 !text-[#F59E0B]">Notify Me</a>
               <span className="text-sm text-white/75">Coming Soon</span>
             </div>
           </div>
@@ -633,7 +613,7 @@ function CurriculumSection() {
               }`}
             >
               <span>Course 1: IAM for Agentic AI</span>
-              <span className="text-[10px] tracking-widest uppercase font-bold text-[#2DD4BF] mt-1">Class Starts May 14</span>
+              <span className="text-[10px] tracking-widest uppercase font-bold text-red-500 mt-1">● Live Now</span>
             </button>
             <button
               onClick={() => setActiveTab("course2")}
@@ -644,7 +624,7 @@ function CurriculumSection() {
               }`}
             >
               <span>Course 2: AI Compliance & Governance</span>
-              <span className="text-[10px] tracking-widest uppercase font-bold text-[#4CAF50] mt-1">Coming Soon</span>
+              <span className="text-[10px] tracking-widest uppercase font-bold text-[#4CAF50] mt-1">Dropping in July</span>
             </button>
             <button
               onClick={() => setActiveTab("course3")}
@@ -799,7 +779,7 @@ function PricingSection() {
           </h2>
           <p className="text-lg text-white/80">
             Individual courses, the advanced engineering track, or the complete program.
-            Course 1 class starts May 14. Early sign-up opens May 4 with a $797 Early Release Rate through June 5 &mdash; join the launch list to lock it in.
+            Course 1 is <strong className="text-white">LIVE</strong> now &mdash; $797 Early-Bird Rate through Aug 1. Course 2 is dropping in July; Courses 3 and 4 follow. Enroll or get notified when each launches.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -925,24 +905,24 @@ function RoadmapSection() {
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {/* Course 1 - Class Starts May 14 */}
+          {/* Course 1 - LIVE — Enroll Now */}
           <div className="reveal rounded-2xl border-2 border-[#2DD4BF] bg-gradient-to-b from-[rgba(45,212,191,0.10)] to-transparent p-8 relative shadow-[0_0_24px_-8px_rgba(45,212,191,0.5)]">
-            <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#2DD4BF]/15 border border-[#2DD4BF]/40">
-              <span className="text-[10px] text-[#2DD4BF] tracking-widest uppercase font-bold">Class Starts May 14</span>
-            </div>
+            <a href="https://aiawarecertified.learnworlds.com/course/iam-agentic-ai-era" target="_blank" rel="noopener noreferrer" className="absolute top-4 right-4 px-3 py-1 rounded-full bg-red-600 border border-red-700 hover:bg-red-500 transition-colors shadow-lg shadow-red-600/40">
+              <span className="text-[10px] text-white tracking-widest uppercase font-bold">● Live — Enroll Now</span>
+            </a>
             <div className="text-4xl font-bold text-[#2DD4BF]/30 font-['Playfair_Display',serif] mb-4">01</div>
             <p className="text-xs text-[#2DD4BF] tracking-wider uppercase font-medium mb-2">Build</p>
             <h3 className="font-['Playfair_Display',serif] text-xl font-bold text-white mb-3 leading-tight">IAM for the Agentic AI Era</h3>
             <p className="text-sm text-white/80 leading-relaxed mb-4">
               Deep and narrow: identity & access management for autonomous AI agents, non-human identities, and Zero Trust.
             </p>
-            <p className="text-xs text-white">8 modules | 8 labs | Exam | IAM badge</p>
+            <p className="text-xs text-white">8 modules | 8 labs | 60-question Capstone | IAM badge</p>
           </div>
 
-          {/* Course 2 - Coming Soon */}
+          {/* Course 2 - Dropping in July */}
           <div className="reveal rounded-2xl border-2 border-[#4CAF50] bg-gradient-to-b from-[rgba(76,175,80,0.06)] to-transparent p-8 relative shadow-[0_0_24px_-8px_rgba(76,175,80,0.5)]">
             <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#4CAF50]/15 border border-[#4CAF50]/25">
-              <span className="text-[10px] text-[#4CAF50] tracking-widest uppercase font-medium">Coming Soon</span>
+              <span className="text-[10px] text-[#4CAF50] tracking-widest uppercase font-medium">Dropping in July</span>
             </div>
             <div className="text-4xl font-bold text-[#4CAF50]/20 font-['Playfair_Display',serif] mb-4">02</div>
             <p className="text-xs text-[#4CAF50] tracking-wider uppercase font-medium mb-2">Govern</p>
@@ -1028,20 +1008,18 @@ function CTASection() {
             Secure the Future of <span className="text-[#0D7377]">AI</span>
           </h2>
           <p className="text-lg text-white/85 mb-10 max-w-xl mx-auto">
-            Course 1 (IAM for the Agentic AI Era) class starts May 14. Early sign-up opens May 4 — $797 Early Release Rate through June 5.
-            Courses 2, 3, and 4 launching soon after Course 1. Get notified when courses are released and you can register.
+            Course 1 (IAM for the Agentic AI Era) is <strong className="text-white">LIVE</strong> now. $797 Early-Bird Rate through Aug 1. Course 2 is dropping in July; Courses 3 and 4 follow. Get notified when each launches so you can enroll.
           </p>
 
-          {/* Course 1 - Notify Me at Launch button */}
+          {/* Course 1 - Enroll Now button */}
           <div className="mb-10">
             <a
-              href={buildMailto(
-                "Course 1 Launch Notification Request \u2014 IAM for the Agentic AI Era",
-                "Hi,\n\nPlease notify me when Course 1: IAM for the Agentic AI Era launches.\n\nName: \nCompany / Role: \nNotes (optional): \n\nThanks!"
-              )}
+              href="https://aiawarecertified.learnworlds.com/course/iam-agentic-ai-era"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-primary inline-block !px-8 !py-4 !text-base"
             >
-              Notify Me at Launch
+              Enroll in Course 1 &rarr;
             </a>
           </div>
 
